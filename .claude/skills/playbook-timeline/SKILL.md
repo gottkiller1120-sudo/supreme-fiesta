@@ -31,3 +31,9 @@ Ablauf nach dem Reel von Titus Harmann (Marketing-Skills + Agent Reach).
 - Nur belegte Aussagen; jede Zeile mit Quelle. Vermutungen als solche kennzeichnen.
 - Ausgabe auf Deutsch.
 - Keine privaten Daten Dritter sammeln; nur öffentliche Inhalte.
+
+## Erfahrungen aus dem ersten Test (Cloud-Sandbox)
+- Agent Reach lässt sich per `python3 -m venv v && v/bin/pip install ./Agent-Reach` installieren (Befehl `agent-reach`).
+- In der Cloud-Sandbox sind Reddit/X und die Exa-Websuche vom Proxy blockiert (403). Dann auf die eingebaute Websuche ausweichen
+  und im Ergebnis vermerken, dass Reaktionen nur aus Sekundärquellen stammen.
+- Für volle Reichweite Agent Reach lokal auf dem eigenen Rechner nutzen (dort mit Login für X/Reddit).
